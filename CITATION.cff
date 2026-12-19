@@ -1,0 +1,18 @@
+# CITATION.cff — how to cite this repository
+cff-version: 1.2.0
+title: "wra-rf: random-forest hub-height wind-speed conversion for large weather models"
+url: "https://github.com/【FILL: your-org】/wra-rf"
+license: MIT
+authors:
+  - name: "【FILL: 姓名 1】"
+  - name: "【FILL: 姓名 2】"
+date: "2025-【FILL: MM】"
+citation:
+  title: "【FILL: 论文标题 — Simulation performance evaluation of meteorological
+    large models and its applicability to wind-resource assessment】"
+  authors:
+    - family-name: "【FILL】"
+    - family-name: "【FILL】"
+  journal: "【FILL: 期刊】"
+  year: "【FILL: 年份】"
+  # doi: "【FILL: 上线后补 DOI】"
